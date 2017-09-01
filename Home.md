@@ -4,12 +4,12 @@
 ## Description
 
 ## Table of Contents
-### Introduction to clustering
-### Comparison of clustering algorithms
-### The importance of clustering in molecular dynamics
-### Detailed installation and usage guidelines
-### Tutorial with a MD dataset
+### Introduction to Clustering
+### Comparison of Clustering Algorithms
+### The Importance of Clustering in Molecular Dynamics
+### Detailed Installation and Usage Guidelines
+### Tutorial With a MD Dataset
 ### Sorin Lab Web Platform (side project)
 ### Hadoop + Spark (side project)
-### Sorin Lab results
+### Sorin Lab Results
 ### References
