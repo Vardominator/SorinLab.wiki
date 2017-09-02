@@ -4,7 +4,7 @@
 ## Description
 
 ## Table of Contents
-### [[Introduction to Clustering]|Introduction to Clustering]]
+### [[Introduction to Clustering|Introduction to Clustering]]
 ### Comparison of Clustering Algorithms
 ### The Importance of Clustering in Molecular Dynamics
 ### Detailed Installation and Usage Guidelines
