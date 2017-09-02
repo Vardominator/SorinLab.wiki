@@ -11,5 +11,6 @@
 ### Tutorial With a MD Dataset
 ### Sorin Lab Web Platform (side project)
 ### Hadoop + Spark (side project)
+### Contributing to hdbscan (side project)
 ### Sorin Lab Results
 ### References
